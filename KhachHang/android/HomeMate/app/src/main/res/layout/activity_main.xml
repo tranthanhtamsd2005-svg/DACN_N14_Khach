@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hm_background"
+    tools:context=".MainActivity">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/home_scroll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toTopOf="@id/home_bottom_navigation"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/hm_screen_margin"
+            android:paddingTop="@dimen/hm_spacing_20"
+            android:paddingEnd="@dimen/hm_screen_margin"
+            android:paddingBottom="@dimen/hm_spacing_24">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/app_name"
+                        android:textAppearance="@style/TextAppearance.HomeMate.Title"
+                        android:textColor="@color/hm_primary" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/hm_spacing_4"
+                        android:text="@string/home_greeting"
+                        android:textAppearance="@style/TextAppearance.HomeMate.Caption" />
+                </LinearLayout>
+
+                <ImageButton
+                    android:id="@+id/home_notifications"
+                    android:layout_width="@dimen/hm_touch_target"
+                    android:layout_height="@dimen/hm_touch_target"
+                    android:background="@drawable/hm_category_icon_background"
+                    android:contentDescription="@string/home_notification_description"
+                    android:padding="@dimen/hm_spacing_12"
+                    android:src="@drawable/ic_hm_notifications" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/home_search"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/hm_search_height"
+                android:layout_marginTop="@dimen/hm_spacing_24"
+                android:background="@drawable/hm_search_background"
+                android:clickable="true"
+                android:contentDescription="@string/home_search_description"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="@dimen/hm_spacing_16"
+                android:paddingEnd="@dimen/hm_spacing_16">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_hm_search" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/hm_spacing_12"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/home_search_hint"
+                    android:textAppearance="@style/TextAppearance.HomeMate.BodySecondary" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/hm_spacing_24"
+                android:background="@drawable/hm_banner_background"
+                android:gravity="center_vertical"
+                android:minHeight="160dp"
+                android:orientation="horizontal"
+                android:padding="@dimen/hm_spacing_20">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/home_banner_badge"
+                        android:textColor="@color/hm_accent"
+                        android:textSize="11sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/hm_spacing_8"
+                        android:text="@string/home_banner_title"
+                        android:textColor="@color/hm_surface"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/hm_spacing_8"
+                        android:text="@string/home_banner_body"
+                        android:textColor="@color/hm_surface"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:layout_marginStart="@dimen/hm_spacing_8"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_role_worker" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/hm_spacing_32"
+                android:text="@string/home_categories_title"
+                android:textAppearance="@style/TextAppearance.HomeMate.Title" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/hm_spacing_4"
+                android:text="@string/home_categories_subtitle"
+                android:textAppearance="@style/TextAppearance.HomeMate.Caption" />
+
+            <TextView
+                android:id="@+id/category_count"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/hm_spacing_16"
+                android:textColor="@color/hm_primary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <ProgressBar
+                android:id="@+id/category_loading"
+                style="?android:attr/progressBarStyle"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/hm_spacing_24"
+                android:indeterminateTint="@color/hm_primary"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/category_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/hm_spacing_16"
+                android:gravity="center"
+                android:minHeight="96dp"
+                android:textAppearance="@style/TextAppearance.HomeMate.BodySecondary"
+                android:visibility="gone" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/category_retry"
+                style="@style/Widget.HomeMate.Button.Secondary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="@dimen/hm_spacing_8"
+                android:text="@string/action_retry"
+                android:visibility="gone" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/category_grid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/hm_spacing_8"
+                android:clipToPadding="false"
+                android:nestedScrollingEnabled="false"
+                android:overScrollMode="never" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/home_bottom_navigation"
+        style="@style/Widget.HomeMate.BottomNavigation"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:menu="@menu/hm_bottom_navigation" />
+</androidx.constraintlayout.widget.ConstraintLayout>

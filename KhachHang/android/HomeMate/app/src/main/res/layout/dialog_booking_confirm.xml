@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/hm_spacing_24"
+        android:paddingTop="@dimen/hm_spacing_8"
+        android:paddingEnd="@dimen/hm_spacing_24"
+        android:paddingBottom="@dimen/hm_spacing_16">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/booking_selected_service"
+            android:textAppearance="@style/TextAppearance.HomeMate.Overline" />
+
+        <TextView
+            android:id="@+id/confirm_service"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_4"
+            android:textAppearance="@style/TextAppearance.HomeMate.Heading" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_16"
+            android:text="@string/booking_region_label"
+            android:textAppearance="@style/TextAppearance.HomeMate.Overline" />
+
+        <TextView
+            android:id="@+id/confirm_region"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_4"
+            android:textAppearance="@style/TextAppearance.HomeMate.Body" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_16"
+            android:text="@string/booking_address_label"
+            android:textAppearance="@style/TextAppearance.HomeMate.Overline" />
+
+        <TextView
+            android:id="@+id/confirm_address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_4"
+            android:textAppearance="@style/TextAppearance.HomeMate.Body" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_16"
+            android:text="@string/booking_description_label"
+            android:textAppearance="@style/TextAppearance.HomeMate.Overline" />
+
+        <TextView
+            android:id="@+id/confirm_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_4"
+            android:textAppearance="@style/TextAppearance.HomeMate.Body" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_16"
+            android:text="@string/service_price_reference_label"
+            android:textAppearance="@style/TextAppearance.HomeMate.Overline" />
+
+        <TextView
+            android:id="@+id/confirm_price"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_4"
+            android:textColor="@color/hm_primary"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_16"
+            android:text="@string/booking_type_label"
+            android:textAppearance="@style/TextAppearance.HomeMate.Overline" />
+
+        <TextView
+            android:id="@+id/confirm_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_4"
+            android:textAppearance="@style/TextAppearance.HomeMate.Body" />
+    </LinearLayout>
+</FrameLayout>

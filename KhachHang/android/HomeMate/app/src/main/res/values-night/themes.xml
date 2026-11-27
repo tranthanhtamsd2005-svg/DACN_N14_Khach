@@ -1,0 +1,19 @@
+<resources>
+    <!-- Giữ giao diện sáng nhất quán khi thiết bị bật chế độ tối. -->
+    <style name="Base.Theme.HomeMate" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/hm_primary</item>
+        <item name="colorOnPrimary">@color/hm_surface</item>
+        <item name="colorPrimaryContainer">@color/hm_primary_light</item>
+        <item name="colorOnPrimaryContainer">@color/hm_primary_dark</item>
+        <item name="colorSecondary">@color/hm_accent</item>
+        <item name="colorSurface">@color/hm_surface</item>
+        <item name="colorOnSurface">@color/hm_text_primary</item>
+        <item name="colorError">@color/hm_error</item>
+        <item name="android:colorBackground">@color/hm_background</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:statusBarColor">@color/hm_background</item>
+        <item name="android:navigationBarColor">@color/hm_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

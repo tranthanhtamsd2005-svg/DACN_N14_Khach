@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/order_location_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hm_background"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:paddingStart="@dimen/hm_screen_margin"
+        android:paddingTop="@dimen/hm_spacing_12"
+        android:paddingEnd="@dimen/hm_screen_margin"
+        android:paddingBottom="@dimen/hm_spacing_12">
+
+        <ImageButton
+            android:id="@+id/order_location_back"
+            android:layout_width="@dimen/hm_touch_target"
+            android:layout_height="@dimen/hm_touch_target"
+            android:background="@drawable/hm_category_icon_background"
+            android:contentDescription="@string/back_description"
+            android:padding="@dimen/hm_spacing_12"
+            android:src="@drawable/ic_hm_back" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/hm_spacing_16"
+            android:layout_weight="1"
+            android:text="@string/order_location_title"
+            android:textAppearance="@style/TextAppearance.HomeMate.Title" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/hm_surface_soft"
+        android:minHeight="180dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/hm_spacing_32">
+
+            <ImageView
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_hm_location" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/hm_spacing_16"
+                android:gravity="center"
+                android:text="@string/order_map_unavailable"
+                android:textAppearance="@style/TextAppearance.HomeMate.Heading" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/hm_spacing_8"
+                android:gravity="center"
+                android:text="@string/order_map_unavailable_body"
+                android:textAppearance="@style/TextAppearance.HomeMate.BodySecondary" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.7"
+        android:fillViewport="true">
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.HomeMate.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/hm_screen_margin"
+            android:layout_marginTop="@dimen/hm_spacing_16"
+            android:layout_marginEnd="@dimen/hm_screen_margin"
+            android:layout_marginBottom="@dimen/hm_spacing_20">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/hm_spacing_20">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/order_location_info"
+                    android:textAppearance="@style/TextAppearance.HomeMate.Heading" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/hm_spacing_16"
+                    android:text="@string/order_location_address_label"
+                    android:textAppearance="@style/TextAppearance.HomeMate.Overline" />
+
+                <TextView
+                    android:id="@+id/order_location_address"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/hm_spacing_4"
+                    android:textAppearance="@style/TextAppearance.HomeMate.Body" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/hm_spacing_16"
+                    android:text="@string/order_location_progress_label"
+                    android:textAppearance="@style/TextAppearance.HomeMate.Overline" />
+
+                <TextView
+                    android:id="@+id/order_location_progress"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/hm_spacing_4"
+                    android:textAppearance="@style/TextAppearance.HomeMate.BodySecondary" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

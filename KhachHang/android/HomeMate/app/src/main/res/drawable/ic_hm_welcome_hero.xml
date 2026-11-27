@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="230dp"
+    android:viewportWidth="320"
+    android:viewportHeight="230">
+    <!-- Nền và bóng đổ nhẹ. -->
+    <path android:fillColor="#D5E5FF"
+        android:pathData="M160,17 A98,98 0,1 0,160 213 A98,98 0,1 0,160 17" />
+    <path android:fillColor="#C3D8F8"
+        android:pathData="M69,208 C110,198 210,198 251,208 C213,218 108,218 69,208 Z" />
+    <!-- Ngôi nhà. -->
+    <path android:fillColor="@color/hm_surface"
+        android:strokeColor="@color/hm_primary"
+        android:strokeWidth="3"
+        android:pathData="M85,104 L160,47 L235,104 V195 H85 Z" />
+    <path android:fillColor="@color/hm_primary"
+        android:pathData="M70,111 L160,37 L250,111 L238,125 L160,62 L82,125 Z" />
+    <path android:fillColor="@color/hm_primary_light"
+        android:pathData="M104,124 H140 V157 H104 Z M180,124 H216 V157 H180 Z" />
+    <path android:fillColor="@color/hm_primary"
+        android:pathData="M119,124 H124 V157 H119 Z M196,124 H201 V157 H196 Z M144,153 H176 V195 H144 Z" />
+    <path android:fillColor="@color/hm_accent"
+        android:pathData="M169,174 A3,3 0,1 0,169 180 A3,3 0,1 0,169 174" />
+    <!-- Huy hiệu dụng cụ sửa chữa. -->
+    <path android:fillColor="@color/hm_surface"
+        android:strokeColor="@color/hm_outline"
+        android:strokeWidth="2"
+        android:pathData="M244,25 A34,34 0,1 0,244 93 A34,34 0,1 0,244 25" />
+    <path android:fillColor="@color/hm_primary"
+        android:pathData="M258,43 A14,14 0,0 1,240 60 L228,73 A6,6 0,0 1,219 64 L232,51 A14,14 0,0 1,249 33 L242,41 L250,49 Z" />
+    <!-- Huy hiệu hoàn thành công việc. -->
+    <path android:fillColor="@color/hm_accent"
+        android:pathData="M72,153 A24,24 0,1 0,72 201 A24,24 0,1 0,72 153" />
+    <path android:fillColor="@android:color/transparent"
+        android:strokeColor="@color/hm_surface"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5"
+        android:pathData="M61,177 L69,185 L84,168" />
+</vector>

@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/role_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hm_surface"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/hm_screen_margin"
+        android:paddingTop="@dimen/hm_spacing_20"
+        android:paddingEnd="@dimen/hm_screen_margin"
+        android:paddingBottom="@dimen/hm_spacing_24">
+
+        <ImageButton
+            android:id="@+id/role_back"
+            android:layout_width="@dimen/hm_touch_target"
+            android:layout_height="@dimen/hm_touch_target"
+            android:background="@drawable/hm_category_icon_background"
+            android:contentDescription="@string/back_description"
+            android:padding="@dimen/hm_spacing_12"
+            android:src="@drawable/ic_hm_back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_32"
+            android:text="@string/app_name"
+            android:textAppearance="@style/TextAppearance.HomeMate.Heading"
+            android:textColor="@color/hm_primary" />
+
+        <TextView
+            android:id="@+id/role_flow_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_12"
+            android:text="@string/button_login"
+            android:textColor="@color/hm_primary"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_20"
+            android:text="@string/auth_role_title"
+            android:textAppearance="@style/TextAppearance.HomeMate.Display" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_8"
+            android:text="@string/auth_role_subtitle"
+            android:textAppearance="@style/TextAppearance.HomeMate.BodySecondary" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_customer"
+            style="@style/Widget.HomeMate.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_32"
+            android:checkable="true"
+            app:checkedIconTint="@color/hm_primary"
+            app:cardForegroundColor="@android:color/transparent"
+            app:rippleColor="@color/hm_primary_light"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:minHeight="112dp"
+                android:orientation="horizontal"
+                android:padding="@dimen/hm_spacing_16">
+
+                <ImageView
+                    android:layout_width="88dp"
+                    android:layout_height="88dp"
+
+                    android:contentDescription="@null"
+
+                    android:src="@drawable/ic_role_customer" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/hm_spacing_16"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/auth_customer"
+                        android:textAppearance="@style/TextAppearance.HomeMate.Heading" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/hm_spacing_4"
+                        android:text="@string/auth_customer_description"
+                        android:textAppearance="@style/TextAppearance.HomeMate.Caption" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_worker"
+            style="@style/Widget.HomeMate.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_16"
+            android:checkable="true"
+            app:checkedIconTint="@color/hm_primary"
+            app:cardForegroundColor="@android:color/transparent"
+            app:rippleColor="@color/hm_primary_light"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:minHeight="112dp"
+                android:orientation="horizontal"
+                android:padding="@dimen/hm_spacing_16">
+
+                <ImageView
+                    android:layout_width="88dp"
+                    android:layout_height="88dp"
+
+                    android:contentDescription="@null"
+
+                    android:src="@drawable/ic_role_worker" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/hm_spacing_16"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/auth_worker"
+                        android:textAppearance="@style/TextAppearance.HomeMate.Heading" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/hm_spacing_4"
+                        android:text="@string/auth_worker_description"
+                        android:textAppearance="@style/TextAppearance.HomeMate.Caption" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_role_continue"
+            style="@style/Widget.HomeMate.Button.Primary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_32"
+            android:text="@string/action_continue" />
+    </LinearLayout>
+</ScrollView>

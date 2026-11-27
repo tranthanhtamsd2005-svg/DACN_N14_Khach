@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="hm_spacing_4">4dp</dimen>
+    <dimen name="hm_spacing_8">8dp</dimen>
+    <dimen name="hm_spacing_12">12dp</dimen>
+    <dimen name="hm_spacing_16">16dp</dimen>
+    <dimen name="hm_spacing_20">20dp</dimen>
+    <dimen name="hm_spacing_24">24dp</dimen>
+    <dimen name="hm_spacing_32">32dp</dimen>
+    <dimen name="hm_screen_margin">20dp</dimen>
+    <dimen name="hm_corner_small">14dp</dimen>
+    <dimen name="hm_corner_medium">16dp</dimen>
+    <dimen name="hm_corner_large">20dp</dimen>
+    <dimen name="hm_touch_target">48dp</dimen>
+    <dimen name="hm_button_height">52dp</dimen>
+    <dimen name="hm_search_height">56dp</dimen>
+    <dimen name="hm_bottom_nav_height">64dp</dimen>
+    <dimen name="hm_card_elevation">0dp</dimen>
+    <dimen name="hm_card_stroke">1dp</dimen>
+    <dimen name="hm_welcome_hero_height">240dp</dimen>
+</resources>

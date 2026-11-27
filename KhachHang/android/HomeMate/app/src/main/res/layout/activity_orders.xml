@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/orders_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hm_background"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:paddingStart="@dimen/hm_screen_margin"
+        android:paddingTop="@dimen/hm_spacing_12"
+        android:paddingEnd="@dimen/hm_screen_margin"
+        android:paddingBottom="@dimen/hm_spacing_12">
+
+        <ImageButton
+            android:id="@+id/orders_back"
+            android:layout_width="@dimen/hm_touch_target"
+            android:layout_height="@dimen/hm_touch_target"
+            android:background="@drawable/hm_category_icon_background"
+            android:contentDescription="@string/back_description"
+            android:padding="@dimen/hm_spacing_12"
+            android:src="@drawable/ic_hm_back" />
+
+        <TextView
+            android:id="@+id/orders_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/hm_spacing_16"
+            android:layout_weight="1"
+            android:text="@string/orders_title"
+            android:textAppearance="@style/TextAppearance.HomeMate.Title" />
+
+        <ImageButton
+            android:id="@+id/orders_refresh"
+            android:layout_width="@dimen/hm_touch_target"
+            android:layout_height="@dimen/hm_touch_target"
+            android:background="@drawable/hm_category_icon_background"
+            android:contentDescription="@string/orders_refresh"
+            android:padding="@dimen/hm_spacing_12"
+            android:src="@drawable/ic_hm_refresh" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/orders_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/hm_screen_margin"
+        android:paddingTop="@dimen/hm_spacing_8"
+        android:paddingEnd="@dimen/hm_screen_margin"
+        android:paddingBottom="@dimen/hm_spacing_8"
+        android:textAppearance="@style/TextAppearance.HomeMate.Caption"
+        android:accessibilityLiveRegion="polite" />
+
+    <ProgressBar
+        android:id="@+id/orders_loading"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/hm_spacing_32"
+        android:indeterminateTint="@color/hm_primary"
+        android:visibility="gone" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/orders_retry"
+        style="@style/Widget.HomeMate.Button.Secondary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/hm_spacing_16"
+        android:text="@string/action_retry"
+        android:visibility="gone" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/orders_list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingStart="@dimen/hm_screen_margin"
+        android:paddingTop="@dimen/hm_spacing_12"
+        android:paddingEnd="@dimen/hm_screen_margin"
+        android:paddingBottom="@dimen/hm_spacing_24"
+        android:visibility="gone" />
+</LinearLayout>

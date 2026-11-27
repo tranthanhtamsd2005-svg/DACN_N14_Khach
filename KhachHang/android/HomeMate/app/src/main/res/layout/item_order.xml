@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Widget.HomeMate.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/hm_spacing_12"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/hm_spacing_20">
+
+        <TextView
+            android:id="@+id/order_item_service"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.HomeMate.Heading" />
+
+        <TextView
+            android:id="@+id/order_item_code"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_8"
+            android:textAppearance="@style/TextAppearance.HomeMate.Caption" />
+
+        <TextView
+            android:id="@+id/order_item_date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_4"
+            android:textAppearance="@style/TextAppearance.HomeMate.Caption" />
+
+        <TextView
+            android:id="@+id/order_item_address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_12"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:textAppearance="@style/TextAppearance.HomeMate.BodySecondary" />
+
+        <TextView
+            android:id="@+id/order_item_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/hm_spacing_16"
+            android:paddingStart="@dimen/hm_spacing_12"
+            android:paddingTop="@dimen/hm_spacing_8"
+            android:paddingEnd="@dimen/hm_spacing_12"
+            android:paddingBottom="@dimen/hm_spacing_8"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/booking_success_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hm_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="@dimen/hm_screen_margin">
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.HomeMate.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:padding="@dimen/hm_spacing_24">
+
+                <TextView
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:background="@drawable/hm_category_icon_background"
+                    android:contentDescription="@string/booking_success_title"
+                    android:gravity="center"
+                    android:text="✓"
+                    android:textColor="@color/hm_success"
+                    android:textSize="42sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/hm_spacing_20"
+                    android:gravity="center"
+                    android:text="@string/booking_success_title"
+                    android:textAppearance="@style/TextAppearance.HomeMate.Title" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/hm_spacing_8"
+                    android:gravity="center"
+                    android:text="@string/booking_success_message"
+                    android:textAppearance="@style/TextAppearance.HomeMate.BodySecondary" />
+
+                <TextView
+                    android:id="@+id/booking_success_code"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/hm_spacing_24"
+                    android:gravity="center"
+                    android:textColor="@color/hm_primary"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/booking_success_service"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/hm_spacing_8"
+                    android:gravity="center"
+                    android:textAppearance="@style/TextAppearance.HomeMate.Body" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/hm_spacing_16"
+                    android:background="@drawable/hm_category_icon_background"
+                    android:padding="@dimen/hm_spacing_12"
+                    android:text="@string/booking_waiting_status"
+                    android:textColor="@color/hm_primary_dark"
+                    android:textStyle="bold" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/booking_success_view"
+                    style="@style/Widget.HomeMate.Button.Primary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/hm_spacing_32"
+                    android:text="@string/booking_view_order" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/booking_success_home"
+                    style="@style/Widget.HomeMate.Button.Secondary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/hm_spacing_8"
+                    android:text="@string/booking_go_home" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
+

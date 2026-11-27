@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/feature_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hm_background">
+
+    <ImageButton
+        android:id="@+id/feature_back"
+        android:layout_width="@dimen/hm_touch_target"
+        android:layout_height="@dimen/hm_touch_target"
+        android:layout_marginStart="@dimen/hm_screen_margin"
+        android:layout_marginTop="@dimen/hm_spacing_16"
+        android:background="@drawable/hm_category_icon_background"
+        android:contentDescription="@string/back_description"
+        android:padding="@dimen/hm_spacing_12"
+        android:src="@drawable/ic_hm_back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/feature_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/hm_screen_margin"
+        android:layout_marginTop="@dimen/hm_spacing_24"
+        android:layout_marginEnd="@dimen/hm_screen_margin"
+        android:textAppearance="@style/TextAppearance.HomeMate.Title"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/feature_back" />
+
+    <TextView
+        android:id="@+id/feature_message"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/hm_screen_margin"
+        android:layout_marginTop="@dimen/hm_spacing_12"
+        android:layout_marginEnd="@dimen/hm_screen_margin"
+        android:textAppearance="@style/TextAppearance.HomeMate.BodySecondary"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/feature_title" />
+</androidx.constraintlayout.widget.ConstraintLayout>

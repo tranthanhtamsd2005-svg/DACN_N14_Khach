@@ -1,0 +1,13 @@
+<resources>
+    <string name="settings_title">Cài đặt</string>
+    <string name="profile_title">Thông tin cá nhân</string>
+    <string name="account_section">Tài khoản của bạn</string>
+    <string name="account_version">HomeMate · Phiên bản %1$s</string>
+    <string name="profile_name">Họ và tên</string>
+    <string name="profile_phone">Số điện thoại</string>
+    <string name="profile_role">Vai trò</string>
+    <string name="profile_readonly">Thông tin được xác thực từ tài khoản của bạn.</string>
+    <string name="settings_session">Quản lý phiên đăng nhập</string>
+    <string name="settings_security">Bạn đăng nhập bằng số điện thoại và mã OTP.</string>
+    <string name="dialog_close">Đóng hộp thoại</string>
+</resources>

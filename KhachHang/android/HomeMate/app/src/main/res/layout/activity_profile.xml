@@ -1,0 +1,97 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/profile_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hm_surface">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:paddingVertical="12dp">
+
+            <ImageButton
+                android:id="@+id/page_back"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/hm_category_icon_background"
+                android:padding="12dp"
+                android:src="@drawable/ic_hm_back"
+                android:contentDescription="@string/back_description" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="16dp"
+                android:text="@string/profile_title"
+                android:textAppearance="@style/TextAppearance.HomeMate.Title" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="24dp"
+            android:text="@string/profile_readonly"
+            android:textAppearance="@style/TextAppearance.HomeMate.BodySecondary" />
+
+        <TextView
+            android:id="@+id/profile_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/state_loading"
+            android:textAppearance="@style/TextAppearance.HomeMate.BodySecondary" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/profile_name"
+            android:textAppearance="@style/TextAppearance.HomeMate.Caption" />
+
+        <TextView
+            android:id="@+id/profile_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="10dp"
+            android:textAppearance="@style/TextAppearance.HomeMate.Heading"
+            android:textIsSelectable="true" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/profile_phone"
+            android:textAppearance="@style/TextAppearance.HomeMate.Caption" />
+
+        <TextView
+            android:id="@+id/profile_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="10dp"
+            android:textAppearance="@style/TextAppearance.HomeMate.Heading"
+            android:textIsSelectable="true" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/profile_role"
+            android:textAppearance="@style/TextAppearance.HomeMate.Caption" />
+
+        <TextView
+            android:id="@+id/profile_role"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingVertical="10dp"
+            android:textAppearance="@style/TextAppearance.HomeMate.Heading"
+            android:textIsSelectable="true" />
+    </LinearLayout>
+</ScrollView>

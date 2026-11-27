@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/service_list_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hm_background"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/hm_screen_margin"
+        android:paddingTop="@dimen/hm_spacing_12"
+        android:paddingEnd="@dimen/hm_screen_margin">
+
+        <ImageButton
+            android:id="@+id/service_list_back"
+            android:layout_width="@dimen/hm_touch_target"
+            android:layout_height="@dimen/hm_touch_target"
+            android:background="@drawable/hm_category_icon_background"
+            android:contentDescription="@string/back_description"
+            android:padding="@dimen/hm_spacing_12"
+            android:src="@drawable/ic_hm_back" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/hm_spacing_16"
+            android:layout_weight="1"
+            android:text="@string/service_list_eyebrow"
+            android:textColor="@color/hm_primary"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/service_list_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/hm_spacing_16"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:paddingStart="@dimen/hm_screen_margin"
+        android:paddingEnd="@dimen/hm_screen_margin"
+        android:textAppearance="@style/TextAppearance.HomeMate.Title" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/hm_spacing_4"
+        android:paddingStart="@dimen/hm_screen_margin"
+        android:paddingEnd="@dimen/hm_screen_margin"
+        android:text="@string/service_list_subtitle"
+        android:textAppearance="@style/TextAppearance.HomeMate.Caption" />
+
+    <TextView
+        android:id="@+id/service_list_count"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/hm_spacing_20"
+        android:paddingStart="@dimen/hm_screen_margin"
+        android:paddingEnd="@dimen/hm_screen_margin"
+        android:textColor="@color/hm_primary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/hm_spacing_8"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/service_list_items"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingStart="@dimen/hm_screen_margin"
+            android:paddingEnd="@dimen/hm_screen_margin"
+            android:paddingBottom="@dimen/hm_spacing_24"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/service_list_state"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/hm_screen_margin">
+
+            <ProgressBar
+                android:id="@+id/service_list_loading"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:indeterminateTint="@color/hm_primary"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/service_list_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/hm_spacing_16"
+                android:gravity="center"
+                android:textAppearance="@style/TextAppearance.HomeMate.BodySecondary" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/service_list_retry"
+                style="@style/Widget.HomeMate.Button.Secondary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/hm_spacing_12"
+                android:text="@string/action_retry"
+                android:visibility="gone" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

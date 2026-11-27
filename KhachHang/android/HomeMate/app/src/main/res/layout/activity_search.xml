@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/search_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hm_background"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/hm_screen_margin"
+        android:paddingTop="@dimen/hm_spacing_12"
+        android:paddingEnd="@dimen/hm_screen_margin">
+
+        <ImageButton
+            android:id="@+id/search_back"
+            android:layout_width="@dimen/hm_touch_target"
+            android:layout_height="@dimen/hm_touch_target"
+            android:background="@drawable/hm_category_icon_background"
+            android:contentDescription="@string/back_description"
+            android:padding="@dimen/hm_spacing_12"
+            android:src="@drawable/ic_hm_back" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/hm_spacing_16"
+            android:layout_weight="1"
+            android:text="@string/search_title"
+            android:textAppearance="@style/TextAppearance.HomeMate.Heading" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/hm_search_height"
+        android:layout_marginStart="@dimen/hm_screen_margin"
+        android:layout_marginTop="@dimen/hm_spacing_20"
+        android:layout_marginEnd="@dimen/hm_screen_margin"
+        android:background="@drawable/hm_search_background"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/hm_spacing_16">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_hm_search" />
+
+        <EditText
+            android:id="@+id/search_input"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="@dimen/hm_spacing_12"
+            android:layout_weight="1"
+            android:background="@null"
+            android:hint="@string/search_input_hint"
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:maxLength="100"
+            android:singleLine="true"
+            android:textColor="@color/hm_text_primary"
+            android:textColorHint="@color/hm_text_secondary"
+            android:textSize="15sp" />
+
+        <ImageButton
+            android:id="@+id/search_clear"
+            android:layout_width="@dimen/hm_touch_target"
+            android:layout_height="@dimen/hm_touch_target"
+            android:background="@null"
+            android:contentDescription="@string/search_clear_description"
+            android:padding="@dimen/hm_spacing_12"
+            android:src="@drawable/ic_hm_close"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/search_result_count"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/hm_spacing_20"
+        android:paddingStart="@dimen/hm_screen_margin"
+        android:paddingEnd="@dimen/hm_screen_margin"
+        android:textColor="@color/hm_primary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/hm_spacing_8"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/search_results"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingStart="@dimen/hm_screen_margin"
+            android:paddingEnd="@dimen/hm_screen_margin"
+            android:paddingBottom="@dimen/hm_spacing_24"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/search_state"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/hm_screen_margin">
+
+            <ProgressBar
+                android:id="@+id/search_loading"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:indeterminateTint="@color/hm_primary"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/search_status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/hm_spacing_16"
+                android:gravity="center"
+                android:text="@string/search_start_prompt"
+                android:textAppearance="@style/TextAppearance.HomeMate.BodySecondary" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/search_retry"
+                style="@style/Widget.HomeMate.Button.Secondary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/hm_spacing_12"
+                android:text="@string/action_retry"
+                android:visibility="gone" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>
